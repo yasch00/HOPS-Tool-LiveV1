@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-29T15:43:11+00:00",
- "since": "2026-11-26",
- "collected": 225,
- "unseen": 139,
- "screened": 134,
+ "generated": "2026-11-30T19:31:19+00:00",
+ "since": "2026-11-27",
+ "collected": 239,
+ "unseen": 161,
+ "screened": 145,
  "added": 0,
  "feed_items": 0,
  "model": "github:openai/gpt-4o-mini"
